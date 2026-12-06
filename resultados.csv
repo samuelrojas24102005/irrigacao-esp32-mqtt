@@ -1,0 +1,5 @@
+etapa,umidade_relativa_pct,modo,saida_gpio26,pausa,mqtt_serial
+1,47,AUTO,OFF,nao,online
+2,17,AUTO,ON,nao,online
+3,47,AUTO,ON,nao,online
+4,71,AUTO,OFF,sim,online
