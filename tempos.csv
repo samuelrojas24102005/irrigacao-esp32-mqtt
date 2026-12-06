@@ -1,0 +1,5 @@
+ensaio,entrada_pot,umidade_pct,interface_sensor_ms,comando,interface_atuador_ms
+1,410,60,608,ON,518
+2,480,54,924,OFF,480
+3,590,43,1040,ON,535
+4,550,47,982,OFF,507
