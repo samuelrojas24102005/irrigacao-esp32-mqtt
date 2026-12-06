@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "author": "Samuel Rojas",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-devkit-c-v4",
+      "id": "esp",
+      "left": 0,
+      "top": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "pot",
+      "left": -175,
+      "top": 42,
+      "attrs": {
+        "value": "550"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led",
+      "left": -155,
+      "top": 204,
+      "attrs": {
+        "color": "blue",
+        "label": "Bomba"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r",
+      "left": -90,
+      "top": 218,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "txt",
+      "left": -175,
+      "top": -5,
+      "attrs": {
+        "text": "Umidade do solo"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "esp:TX",
+      "$serialMonitor:RX",
+      "",
+      []
+    ],
+    [
+      "esp:RX",
+      "$serialMonitor:TX",
+      "",
+      []
+    ],
+    [
+      "pot:SIG",
+      "esp:34",
+      "green",
+      []
+    ],
+    [
+      "pot:VCC",
+      "esp:3V3",
+      "red",
+      []
+    ],
+    [
+      "pot:GND",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:26",
+      "r:2",
+      "blue",
+      []
+    ],
+    [
+      "r:1",
+      "led:A",
+      "blue",
+      []
+    ],
+    [
+      "led:C",
+      "esp:GND.1",
+      "black",
+      []
+    ]
+  ]
+}
